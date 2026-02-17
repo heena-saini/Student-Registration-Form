@@ -1,0 +1,16 @@
+
+body {
+    display: flex;
+    justify-content: center; /* horizontal center */
+    align-items: center;     /* vertical center */
+    height: 100vh;           /* full viewport height */
+}
+
+/*form text alignment*/
+form {
+    text-align: left;
+    background-color: rgb(205, 83, 201);
+    color: aliceblue;
+    padding: 10px 50px;
+}
+
